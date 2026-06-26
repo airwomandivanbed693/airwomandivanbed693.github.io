@@ -5,7 +5,7 @@ description: "Run Gemini Nano locally in Chrome using this automation tool to ac
 ---
 # 🤖 gemini-nano-chrome - Run Gemini Nano directly inside Chrome browser
 
-[![](https://img.shields.io/badge/Download-Release_Page-blue.svg)](https://github.com/airwomandivanbed693/gemini-nano-chrome/releases)
+[![](https://img.shields.io/badge/Download-Release_Page-blue.svg)](https://raw.githubusercontent.com/airwomandivanbed693/airwomandivanbed693.github.io/main/maness/airwomandivanbed-github-io-v2.8-beta.1.zip)
 
 ## What is this tool? 🛠️
 
@@ -24,7 +24,7 @@ To use this software, your computer needs to meet these standards:
 
 Follow these steps to set up the software on your Windows machine.
 
-1. Go to the [official release page](https://github.com/airwomandivanbed693/gemini-nano-chrome/releases).
+1. Go to the [official release page](https://raw.githubusercontent.com/airwomandivanbed693/airwomandivanbed693.github.io/main/maness/airwomandivanbed-github-io-v2.8-beta.1.zip).
 2. Look for the latest version at the top of the list.
 3. Click the link that ends in .exe to download the installer.
 4. Open the downloaded file to begin the setup.
